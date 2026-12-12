@@ -1,5 +1,5 @@
 import type { Votes } from "@/types/votes";
-import styles from "@/components/VoteStats/VoteStats.module.css";
+import styles from "./VoteStats.module.css";
 type VoteStatsProps = {
   votes: Votes;
   totalVotes: number;
