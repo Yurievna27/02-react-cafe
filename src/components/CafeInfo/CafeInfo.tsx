@@ -1,5 +1,5 @@
-import styles from "./CafeInfo.module.css"
-export default function CafeInfo() {
+import styles from "@/components/CafeInfo/CafeInfo.module.css"
+export function CafeInfo() {
   return (
     <div className={styles.container}>
       <h1 className={styles.title}>Sip Happens Café</h1>
